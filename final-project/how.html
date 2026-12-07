@@ -7,6 +7,83 @@
     <title>How</title>
 </head>
 <body>
-    <h1>How to Implement Accessible Design</h1>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header>
+    <h1>How to Design for Accessibility</h1>
+    <nav class="navbar" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="how.html">How?</a></li>
+                <li><a href="what.html">What?</a></li>
+                <li><a href="why.html">Why?</a></li>
+            </ul>
+        </nav>
+    </header>
+<main class="main" id="main-content">
+    <section>
+        <h2>But how do you actually design for accessibility?</h2>
+        <p>Here are some practical tips for designing with accessibility in mind.</p>
+    </section>
+    <section>
+        <aside>
+            <h3>Use Semantic HTML</h3>
+            <p>Write website code with semantic HTML, using elements such as:</p>
+            <code>&lt;header&gt;
+            &lt;nav aria-label="Main navigation"&gt;
+            &lt;a href="index.html"&gt;Home&lt;/a&gt;
+            &lt;/nav&gt;
+            &lt;/header&gt;
+            &lt;main&gt;
+            &lt;article&gt;
+            &lt;h1&gt;Page heading&lt;/h1&gt;
+            &lt;p&gt;Your content goes here.&lt;/p&gt;
+            &lt;/article&gt;
+            &lt;/main&gt;
+            &lt;footer&gt;
+            &lt;p&gt;Footer information&lt;/p&gt;
+            &lt;/footer&gt;</code>
+            <p>avoid meaningless elements like div if a descriptive tag exists</p>
+            </aside>
+            <aside>
+                <h3>Make images accessible</h3>
+                <p>All images should have descriptive alternative text for screen readers, or if images fail to load.</p>
+                <p>for example:</p>
+                <code>&lt;img
+                src="students.jpg"
+                alt="A group of students walking with backpacks"
+                &gt;</code>
+            </aside>
+            <aside>
+                <h3>Design for keyboard navigation</h3>
+                <p>Not everyone uses a mouse. Some people navigate entirely through their keyboard or assistive technology</p>
+                <p>Some useful ways to make your site keyboard navigatable include...</p>
+                <ul>
+                    <li>Making interactive elements keyboard accessible</li>
+                    <li>Using real buttons and links instead of clickable divs</li>
+                    <li>Keeping the focus indicator visible</li>
+                    <li>Ensuring the tab order follows the content logically</li>
+                    <li>Providing a skip link to bypass repeated navigation</li>
+                </ul>
+            </aside>
+            <aside>
+                <h3>Use color and contrast</h3>
+                <p>Text needs contrast against its background to be legible</p>
+                <p>WCAG 2.2 Level AA generally requires a contrast ratio of at least 4.5:1 for normal text and 3:1 for large text.</p>
+                <p>Never use color alone to convey information</p>
+            </aside>
+            <aside>
+                <h3>Most importantly... Test your site!</h3>
+                <p>Use tools such as WEBAIMS <a href="https://webaim.org/resources/contrastchecker/">contrast ratio checker</a> and W3C's <a href="https://validator.w3.org/nu/#textarea"> HTML validator</a> to ensure your site is meeting accessibility standards</p>
+            </aside>
+        </section>
+    </main>
+        <footer>
+        <h2>Check out my sources:</h2>
+        <ul>
+            <li><a href="https://www.who.int/health-topics/disability#tab=tab_1">World Health Organization: Disability</a>
+            <li><a href="https://www.ada.gov/resources/web-guidance/">ADA: Guidance on Web Accessibility and the ADA</a>
+            <li><a href="https://www.w3.org/">W3C: World Wide Web Consortium</a></li>
+        </ul>
+    </footer>
 </body>
 </html>
